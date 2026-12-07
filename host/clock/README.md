@@ -22,7 +22,7 @@ bash host/clock/install.sh --uninstall
 
 This is a fallback, not a fix: the restored time is the last hourly/shutdown save, not the
 real time. The real fix is a backup battery for the RTC. `rmw-zenohd` additionally waits for
-chrony (bounded) before starting — see `robot-net/zenoh/` and `ROBOT-09` in the infra repo.
+chrony (bounded) before starting — see `robot-net/zenoh/` and `ROBOT-10` in the infra repo.
 
 Containers already running with a wrong clock do not correct themselves; restart them after
 chrony has synced.
